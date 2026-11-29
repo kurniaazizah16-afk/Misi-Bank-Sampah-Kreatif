@@ -1,0 +1,6 @@
+{
+  "name": "Misi Bank Sampah Kreatif",
+  "description": "Media Pembelajaran Interaktif (MPI) STEAM Prakarya SMP Kelas 8 tentang pengolahan bahan limbah anorganik botol plastik air mineral menjadi Lampu Hias LED, Pot Gantung, dan Tempat Alat Tulis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
